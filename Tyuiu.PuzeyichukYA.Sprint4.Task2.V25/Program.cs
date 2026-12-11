@@ -8,13 +8,13 @@ namespace Tyuiu.PuzeyichukYA.Sprint4.Task2.V25
         {
             DataService ds = new DataService();
 
-            Console.Title = "Спринт #4 | Выполнил: Пузейчук Я.А. | ИИПб-24-1";
+            Console.Title = "Спринт #4 | Выполнил: Пузейчук Я.А. | ПИНб-26-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #4                                                               *");
             Console.WriteLine("* Тема: Одномерные массивы (генератор случайных чисел)                    *");
             Console.WriteLine("* Задание #2                                                              *");
             Console.WriteLine("* Вариант #25                                                             *");
-            Console.WriteLine("* Выполнил: Пузейчук Я.А. | ИИПб-24-1                                     *");
+            Console.WriteLine("* Выполнил: Пузейчук Я.А. | ПИНб-26-1                                     *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* Дан одномерный целочисленный массив на 11 элементов, заполненный        *");

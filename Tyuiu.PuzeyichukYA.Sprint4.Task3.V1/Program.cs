@@ -8,13 +8,13 @@ namespace Tyuiu.PuzeyichukYA.Sprint4.Task3.V1
         {
             DataService ds = new DataService();
 
-            Console.Title = "Спринт #4 | Выполнил: Пузейчук Я.А. | ИИПб-24-1";
+            Console.Title = "Спринт #4 | Выполнил: Пузейчук Я.А. | ПИНб-26-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #4                                                               *");
             Console.WriteLine("* Тема: Двумерные массивы (статические значения)                          *");
             Console.WriteLine("* Задание #3                                                              *");
             Console.WriteLine("* Вариант #1                                                              *");
-            Console.WriteLine("* Выполнил: Пузейчук Я.А. | ИИПб-24-1                                     *");
+            Console.WriteLine("* Выполнил: Пузейчук Я.А. | ПИНб-26-1                                     *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* Дан двумерный целочисленный массив 5 на 5 элементов, заполненный        *");

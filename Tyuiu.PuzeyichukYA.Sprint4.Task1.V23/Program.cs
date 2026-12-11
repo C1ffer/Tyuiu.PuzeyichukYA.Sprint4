@@ -8,13 +8,13 @@ namespace Tyuiu.PuzeyichukYA.Sprint4.Task1.V23
         {
             DataService ds = new DataService();
 
-            Console.Title = "Спринт #4 | Выполнил: Пузейчук Я.А. | ИИПб-24-1";
+            Console.Title = "Спринт #4 | Выполнил: Пузейчук Я.А. | ПИНб-26-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #4                                                               *");
             Console.WriteLine("* Тема: Одномерные массивы (ввод с клавиатуры)                            *");
             Console.WriteLine("* Задание #1                                                              *");
             Console.WriteLine("* Вариант #23                                                             *");
-            Console.WriteLine("* Выполнил: Пузейчук Я.А. | ИИПб-24-1                                     *");
+            Console.WriteLine("* Выполнил: Пузейчук Я.А. | ПИНб-26-1                                     *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* Дан одномерный целочисленный массив на 17 элементов, заполненный        *");
